@@ -5,16 +5,15 @@ title: "Joseph Cho"
 ## About Me
 
 - **Name**: Joseph Cho
-- **Education**: CS @ UMD
-- **Interests**: Software Engineering
-- **Seeking**: 2026 NG, 2025 Fall / 2026 Spring Internships
+- **Education**: CS, MATH @ UMD
+- **Interests**: Distributed Systems, Databases
+- **Seeking**: Nothing For Now
 
 ## Work Experience
 
 - **TBD**: To Be Decided...
-- **Amazon (Summer 2025, SDE Intern)**: Worked on the core shopping team
-- **Verisign (Summer 2024, SWE Intern)**: Worked on a domain registry service
-- **UMD CS Dept (Fall 2023, Spring 2024, Teaching Assistant)**: Taught OOP, DSA, and Discrete Structures
+- **Amazon (Summer 2025, SDE Intern)**: Core shopping
+- **Verisign (Summer 2024, SWE Intern)**: Domain registry service
 
 ## Club Projects
 
@@ -27,6 +26,6 @@ club (H4I) for Food For All DC
 
 ## Contacts
 
-- **Linkedin**: https://www.linkedin.com/in/jcho1114
-- **Github**: https://github.com/Jcho114
+- **Linkedin**: https://www.linkedin.com/in/josephcho20
+- **Github**: https://github.com/jchocd
 - **Email**: joseph.cho20@gmail.com
