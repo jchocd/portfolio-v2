@@ -7,22 +7,18 @@ title: "Joseph Cho"
 - **Name**: Joseph Cho
 - **Education**: CS, MATH @ UMD
 - **Interests**: Distributed Systems, Databases
-- **Seeking**: Nothing For Now
+- **Seeking**: N/A
 
 ## Work Experience
 
-- **TBD**: To Be Decided...
-- **Amazon (Summer 2025, SDE Intern)**: Core shopping
-- **Verisign (Summer 2024, SWE Intern)**: Domain registry service
+- **Databricks (07/2026 - Present)**: Storage Infra
+- **Amazon (06/2025 - 08/2025)**: Core Shopping
+- **Verisign (05/2024 - 08/2024)**: Domain Registry
 
-## Club Projects
+## Club Experience
 
-- **Gateway Antenna Site Suitability Platform (Spring 2025, SWE)**: Worked via a UMD consulting club (ADC)
-for Project Kuiper
-- **Satellite Analysis Platform (Fall 2024, Tech Lead)**: Worked via a UMD consulting club (ADC)
-for Project Kuiper
-- **Food For All DC Application Redesign (Fall 2024, SWE)**: Worked via a UMD consulting
-club (H4I) for Food For All DC
+- **Amazon Project Kuiper (08/2024 - 06/2025)**: Projects via ADC
+- **Food For All DC (08/2024 - 12/2024)**: Project via H4I
 
 ## Contacts
 
